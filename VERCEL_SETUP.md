@@ -18,8 +18,6 @@
 | --- | --- |
 | `VITE_SUPABASE_URL` | *(انسخ من Supabase → Project Settings → API → Project URL)* |
 | `VITE_SUPABASE_ANON_KEY` | *(انسخ من Supabase → Project Settings → API → anon public)* |
-| `VITE_ADMIN_USERNAME` | *(اسم المستخدم للمشرف — لا تضعه داخل الكود أبداً)* |
-| `VITE_ADMIN_PASSWORD` | *(كلمة مرور المشرف — لا تضعها داخل الكود أبداً)* |
 
 ---
 
