@@ -173,10 +173,6 @@ export const AdminsTab = () => {
   };
 
   const handleToggleActive = async (admin: ManagedAdmin) => {
-    if (admin.username === import.meta.env.VITE_ADMIN_USERNAME) {
-      toast.error(isRTL ? 'لا يمكن تعطيل هذا الحساب' : 'Cannot disable this account');
-      return;
-    }
     if (busyId) return;
     setBusyId(admin.id);
     try {
@@ -194,11 +190,6 @@ export const AdminsTab = () => {
   };
 
   const handleDelete = async (admin: ManagedAdmin) => {
-    if (admin.username === import.meta.env.VITE_ADMIN_USERNAME) {
-      toast.error(isRTL ? 'لا يمكن حذف هذا الحساب' : 'Cannot delete this account');
-      return;
-    }
-
     if (!confirm(isRTL ? `هل أنت متأكد من حذف المشرف «${admin.username}» نهائياً؟` : 'Are you sure you want to delete this admin?')) {
       return;
     }
